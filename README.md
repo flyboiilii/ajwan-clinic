@@ -1,49 +1,58 @@
-# Bin Aamer Dental Center — unofficial website preview
+# Ajwan Dental Clinics, Al Wurud, Riyadh: unofficial website preview
 
-A bilingual preview site (English at `/`, Arabic at `/ar`) for Bin Aamer Dental Center, Mraisheed, Fujairah. Made for the clinic's review. Not the clinic's official site, not indexed.
+A bilingual preview (English at `/`, Arabic at `/ar/`) for Ajwan Dental Clinics (عيادات أجوان),
+12215 King Fahd Road, Al Wurud, Riyadh. Made for the clinic to review. It is not the clinic's
+official site and it is not indexed (`noindex, nofollow, nocache` on both routes, plus `robots.txt`).
 
-## Facts and sources (all checked 13 December 2026)
+Built and checked on 17 December 2026.
 
-| Fact on the site | Value used | Source |
+## Facts and sources
+
+| Fact on the page | Value used | Source |
 | --- | --- | --- |
-| Trading name | Bin Aamer Dental Center / مركز بن عامر لطب الأسنان | The clinic's own Instagram profile name, the WhatsApp Business profile name and the reception wall sign. Google's listing says "Bin Aamer Dental عيادة بن عامر للاسنان"; the clinic's own form is used, as instructed |
-| Wordmark | Bin Aamer / Dental Center / بن عامر / لطب الأسنان | Logo on the Instagram profile picture and the gold wall sign |
-| City | Fujairah | Google listing |
-| Address | Office 309, 3rd floor, Emirates Islamic Bank building, Mraisheed, Fujairah | Google listing address field, plus the clinic's own Instagram bio («مصرف الامارات الاسلامي ، الطابق 309,3») |
-| Landmark note | "inside the Emirates Islamic Bank building … take the lift to the third floor" | Derived from the address: the clinic is on the third floor of a bank building, which patients need spelled out |
-| Coordinates / map | 25.1214843, 56.3373744 | Google listing, place ID ChIJrXmvWWH59D4RHOHYwd3GcYE |
-| WhatsApp | +971 50 559 7726 (0505597726) | Instagram bio; `wa.me/971505597726` resolves to the profile "Bin Aamer Dental Center \| مركز بن عامر لطب الأسنان" |
-| Landline | +971 9 238 7123 | Google listing and Instagram bio |
-| Hours | Sat to Thu 11:00 AM–8:30 PM, closed Friday | Google listing hours panel |
-| Google rating | 4.9 from 414 reviews | Google listing |
-| Treatments | Orthodontics, gum treatment (periodontist), fluoride | The clinic's own Instagram highlight titles: تقويم الأسنان, أخصائي اللثة, Flouride |
-| Instagram | instagram.com/binaamer_dental_ | The clinic's own profile |
+| Trading name | Ajwan Dental Clinics / عيادات أجوان | The clinic's own sign over the entrance (AJWAN CLINICS) and its Google listing, which reads اجوان لطب الاسنان ajwan dental |
+| Address | 12215 King Fahd Road, Al Wurud, Riyadh 12215 | Google listing address field, read 17 Dec 2026 |
+| Landmark note | The listing's own note names مركز الأندلس التجاري (Al Andalus Commercial Centre) | The listing, read 17 Dec 2026, shown as a note because a visitor will not find the clinic by street number alone |
+| WhatsApp | +966 59 296 1020 | **The clinic's own choice**: its listing's website field is the link `https://wa.me/+966592961020`. The page's button opens that number, and the number is printed next to it and in the details block. It is not described anywhere as verified or as a Business account: `wa.me/966592961020` returns a plain number page, and a test showed that page is also what a deliberately fake number returns, so it proves nothing about the account |
+| Landline | 011 548 8889 (+966 11 548 8889) | The listing's phone field, read 17 Dec 2026 |
+| Hours | Saturday to Thursday 11:00 AM to 9:30 PM, Friday closed | The listing's per-day hours entries, all seven read on 17 Dec 2026 |
+| Rating | 4.7 from 227 reviews | Google listing, 17 Dec 2026. The sheet's earlier count was 226; the panel showed 227 |
+| Review topics | Clean 26, staff 13, sterilisation 11, medical 9 | The listing's own review-topic chips, read 17 Dec 2026 |
+| Photographs | The sign over the entrance, the lounge, the reception desk, two treatment rooms, and the gold name on the interior wall | The clinic's own photographs on its public Google listing, downloaded 17 Dec 2026 |
+| Web presence | A wa.me chat link only. No site, no treatment menu, no price list, no roster | The listing, read 17 Dec 2026 |
 
-Google Maps place: https://www.google.com/maps/search/?api=1&query=Bin+Aamer+Dental+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A8%D9%86+%D8%B9%D8%A7%D9%85%D8%B1+%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86&query_place_id=ChIJrXmvWWH59D4RHOHYwd3GcYE
+Google Maps place: https://www.google.com/maps/search/?api=1&query=ajwan+dental+al+wurud+riyadh
 
-### Treatments: the clinic's own three, nothing more
+### Review quote
 
-The treatment section carries only the three services the clinic publishes itself in its Instagram highlights. Implants, veneers, whitening, crowns and root canals are absent: nothing the clinic controls names them. The general education sections (orthodontics month by month, gum health stage by stage) are labelled on the page as general education, not as this clinic's services or results.
+Sara ab, two weeks ago, on the clinic's Google listing, quoted as written in Arabic, with our
+English rendering labelled as a translation on the English route. Chosen because it is typical:
+it names cleanliness and the staff, which are the two biggest topics, and it names no result at
+all. The most effusive review on the page was passed over.
 
-### Doctors: no roster
+### The admission on the page
 
-The clinic publishes no doctor list. A before/after orthodontics graphic the clinic posted to its Google listing credits Dr Shilpa Dineshan, but that is a single case caption, not a roster, so no doctors section is built and the case graphic is not reused.
+One plain statement in the body: the only link on the clinic's listing is a WhatsApp chat and there
+is no site behind it, no menu, no prices and no roster. Same class as the other previews: what the
+listing does not publish.
 
 ### Deliberately left out
 
-- **Prices.** None published anywhere.
-- **Patient cases and review quotes.** The clinic's case graphic and its reviews are not reused on the page.
-- **Facebook, email.** None published by the clinic.
+- **A treatment list.** None is published. The three items on the page are the listing's review
+  topics, and the page says so.
+- **A doctor roster, prices, insurance, parking.** Not published anywhere verifiable.
 
-## Illustrations and photography
+## Layout and build
 
-The hero photograph and the two photos in the "Inside the clinic" band are the clinic's own photographs from its public Google listing (reception and a treatment room), captioned on the page as exactly that. No stock photography is used. Before/after pairs are generated illustrations, captioned as illustrations. 3D explainers use the template's models.
+    python3 build.py "/ajwan-clinic" ~/work/build-ajwan
 
-## Build
+The page opens on what the reviews actually say, which is cleanliness and sterilisation rather than
+any procedure, and that is a different lead from the other previews. Hours are a plain seven-day
+table with a closed Friday. Palette is measured from the clinic's photographs: walnut panelling,
+cream stone, gold lettering. Display type is a serif set roman, unlike the two sans previews.
 
-```
-npm install
-npm run build   # static export into out/
-```
+Photographs in `photos/` are the clinic's own, cropped from the listing. `ba/` holds the shared
+before-and-after illustration set; the page says in both languages that those are illustrations and
+that they show a change the clinic's own reviews do not describe.
 
-Base path is `/binaamer-dental-center-demo-instinct`, matching the repository name on GitHub Pages.
+Fonts are self-hosted in `fonts/`.
