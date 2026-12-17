@@ -373,3 +373,4 @@ html.js.is-loading:not(.is-done) .loader{animation:loaderLift .7s cubic-bezier(.
 .case-gallery .case-pair{scroll-snap-align:start}
 @media (max-width:900px){.case-gallery{grid-auto-columns:76%}}
 @media (max-width:560px){.case-gallery{grid-auto-columns:86%}}
+[dir="rtl"] .check li::before{content:counter(ck,arabic-indic)}
